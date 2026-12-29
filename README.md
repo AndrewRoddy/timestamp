@@ -16,18 +16,14 @@ I think it will be so cool to see that the days I commited more code were the sa
 5. Then run the python file with `uv run` and it should just work
 
 ### FAQ
-##### 👾 GitHub
+##### GitHub
 **Problem** : The 'OrgName' organization forbids access via a fine-grained personal access tokens if the token's lifetime is greater than 366 days
 Set maximum lifetimes for personal access tokens
 **Solution** : Change your fine-grained personal access token to be expire in less than 366 days
 
 ### Implementation Plan
-Everything we track should be immutable. 
-    Meaning once the day has passed there should be no way/reason to edit it.
-    This is important as once we add it, we don't need to update it.
-    I only want to append to the files and editing them can cause data loss
 
-'key' : "##### 👾 GitHub Commits"
+'key' : "##### GitHub Commits"
 1. Checks through the format for the first thing to implement
 2. Checks the start date of task (ex : First day commiting to github)
     1. If there is no start date, it will pull all data and find it
@@ -47,3 +43,28 @@ Methods of getting data
 2. Requesting data as a zip (YouTube, Spotify)
 3. Exporting the data (Health, Calendar)
 
+### Features
+
+ - GitHub Commits
+ - Calendar
+ - Health Data
+   - Steps
+   - Time Asleep
+   - Sleep Score
+   - Water Intake
+   - Max Heart Rate
+   - Min Heart Rate
+   - Average HRV
+ - Workouts
+ - To Do List Tasks
+ - Steam Achievements
+ - ️Retro Achievments
+ - ️Minecraft Speedrun Ranked
+ - Obsidian Notes Created
+ - Obsidian Notes Mofidied
+ - Anki Flash Cards
+ - Netflix Movies Watched
+ - HBO Movies Watched
+ - YouTube Uploads
+ - YouTube Watch History
+ - Spotify Listen History
